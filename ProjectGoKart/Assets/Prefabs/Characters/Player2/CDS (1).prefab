@@ -405,6 +405,7 @@ Transform:
   - {fileID: 4280410712272786861}
   - {fileID: 3610570002043049144}
   - {fileID: 3558073830854212896}
+  - {fileID: 7616582177391219202}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &3921126788240392009
@@ -711,10 +712,50 @@ MonoBehaviour:
   m_ControlsChangedEvent:
     m_PersistentCalls:
       m_Calls: []
-  m_ActionEvents: []
+  m_ActionEvents:
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 7e1f315d-99fd-4615-8130-4275eb10cb32
+    m_ActionName: 'Drive/Forward[/XInputControllerWindows/buttonSouth,/XInputControllerWindows1/buttonSouth]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 48ccca87-db6c-4eab-8e33-be81270794c4
+    m_ActionName: 'Drive/Backward[/XInputControllerWindows/buttonEast,/XInputControllerWindows1/buttonEast]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: cd172ec5-ef02-4fc8-8ea1-616b60d01c35
+    m_ActionName: 'Drive/Turning[/XInputControllerWindows/leftStick,/XInputControllerWindows1/leftStick]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 8f7e0326-3192-4197-aa85-16bab2b35cb7
+    m_ActionName: 'Drive/Pause[/XInputControllerWindows/start,/XInputControllerWindows1/start]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 2c7acca7-f8cc-43fc-b89c-03e75f8622b0
+    m_ActionName: 'Drive/Action 1[/XInputControllerWindows/buttonNorth,/XInputControllerWindows1/buttonNorth]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: e3fe6bdd-55d5-48df-93b7-ca2a63616c7e
+    m_ActionName: 'Drive/Dash[/XInputControllerWindows/leftShoulder,/XInputControllerWindows1/leftShoulder]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: e754c364-6fdf-4cfb-b4e4-f1d38fdf8991
+    m_ActionName: 'Drive/Action 2[/XInputControllerWindows/buttonWest,/XInputControllerWindows1/buttonWest]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 5f47f99a-642e-425c-818f-dc52242170ca
+    m_ActionName: 'UI/Select move[/XInputControllerWindows/leftStick,/XInputControllerWindows1/leftStick,/XInputControllerWindows/dpad,/XInputControllerWindows1/dpad]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 1c81c210-47ee-4e06-a24e-a5fcd6c878e3
+    m_ActionName: 'UI/Submit[/XInputControllerWindows/buttonSouth,/XInputControllerWindows1/buttonSouth]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 8c17640e-3852-4156-8e46-6bccec4afc17
+    m_ActionName: 'UI/cancel[/XInputControllerWindows/buttonEast,/XInputControllerWindows1/buttonEast]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: Xbox
-  m_DefaultActionMap: ee71f81d-0c52-48fd-93c6-c0df4061f638
+  m_DefaultActionMap: Drive
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
 --- !u!1 &7860289604038284184
@@ -1237,4 +1278,70 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: ba4f662d45813a1428e5fcef7bd81a4e, type: 3}
   m_PrefabInstance: {fileID: 4023744383025282649}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7500870808669796436
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2105706048398738376}
+    m_Modifications:
+    - target: {fileID: 120466207293155926, guid: da2a8c8bcff4bdd44af80fdbf853e620, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 120466207293155926, guid: da2a8c8bcff4bdd44af80fdbf853e620, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.04
+      objectReference: {fileID: 0}
+    - target: {fileID: 120466207293155926, guid: da2a8c8bcff4bdd44af80fdbf853e620, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 120466207293155926, guid: da2a8c8bcff4bdd44af80fdbf853e620, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 120466207293155926, guid: da2a8c8bcff4bdd44af80fdbf853e620, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 120466207293155926, guid: da2a8c8bcff4bdd44af80fdbf853e620, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 120466207293155926, guid: da2a8c8bcff4bdd44af80fdbf853e620, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 120466207293155926, guid: da2a8c8bcff4bdd44af80fdbf853e620, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 120466207293155926, guid: da2a8c8bcff4bdd44af80fdbf853e620, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 120466207293155926, guid: da2a8c8bcff4bdd44af80fdbf853e620, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7825585418599114180, guid: da2a8c8bcff4bdd44af80fdbf853e620, type: 3}
+      propertyPath: m_Name
+      value: Dizzy
+      objectReference: {fileID: 0}
+    - target: {fileID: 7825585418599114180, guid: da2a8c8bcff4bdd44af80fdbf853e620, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: da2a8c8bcff4bdd44af80fdbf853e620, type: 3}
+--- !u!4 &7616582177391219202 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 120466207293155926, guid: da2a8c8bcff4bdd44af80fdbf853e620, type: 3}
+  m_PrefabInstance: {fileID: 7500870808669796436}
   m_PrefabAsset: {fileID: 0}

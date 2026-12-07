@@ -116,7 +116,7 @@ public partial class @Driving: IInputActionCollection2, IDisposable
                     ""name"": ""Turning"",
                     ""type"": ""Value"",
                     ""id"": ""cd172ec5-ef02-4fc8-8ea1-616b60d01c35"",
-                    ""expectedControlType"": ""Vector2"",
+                    ""expectedControlType"": """",
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": true,
@@ -285,7 +285,7 @@ public partial class @Driving: IInputActionCollection2, IDisposable
                     ""path"": ""<Gamepad>/leftStick"",
                     ""interactions"": """",
                     ""processors"": """",
-                    ""groups"": """",
+                    ""groups"": "";Xbox"",
                     ""action"": ""Select move"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
@@ -296,7 +296,7 @@ public partial class @Driving: IInputActionCollection2, IDisposable
                     ""path"": ""<Gamepad>/dpad"",
                     ""interactions"": """",
                     ""processors"": """",
-                    ""groups"": """",
+                    ""groups"": "";Xbox"",
                     ""action"": ""Select move"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false

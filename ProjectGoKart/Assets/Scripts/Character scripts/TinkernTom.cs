@@ -10,14 +10,14 @@ public class TinkernTom : MonoBehaviour
     public float powerUp = 0, dash =0;
     public int datime,explosion;
     public GameObject tathrow, boom;
-    public GameObject icon1, icon2,icon3;
+    public GameObject pasBarHalf, pasBarFull, tier1BarHalf, tier1BarFull;
     bool enoughSlices = true;
 
     public bool isPlayer1,isPlayer2;
 
     public NewInputDriving kart;
 
-    public GameObject dashu, spuke;
+    //public GameObject dashu, spuke;
 
     public int ani;
     private void OnTriggerEnter(Collider other)
@@ -40,7 +40,8 @@ public class TinkernTom : MonoBehaviour
     // Update is called once per frame
     void FixedUpdate()
     {
-        //if (powerUp == 0) { LeanTween.moveX(spuke.GetComponent<RectTransform>(), -250, ani); }//icon1.SetActive(false); icon2.SetActive(false); icon3.SetActive(false); }
+        if (powerUp == 0) { pasBarHalf.SetActive(false); pasBarFull.SetActive(false); tier1BarHalf.SetActive(false); tier1BarFull.SetActive(false); }
+            //moveX(spuke.GetComponent<RectTransform>(), -250, ani); }// }
         if (dash == 0) { StartCoroutine(Always()); }
         //if (dash >= 2) 
         //{
@@ -80,10 +81,11 @@ public class TinkernTom : MonoBehaviour
         //        }
         //    }
         //}
-        //if (powerUp == 1) { LeanTween.moveX(spuke.GetComponent<RectTransform>(), -125, ani); }
+        if (powerUp == 1) { tier1BarHalf.SetActive(true); }
+            //RectTransform. .moveX(spuke.GetComponent<RectTransform>(), -125, ani); }
         if (powerUp == 2)
         {
-            //icon3.SetActive(true);
+            tier1BarFull.SetActive(true);
             enoughSlices = false;
             //LeanTween.moveX(spuke.GetComponent<RectTransform>(), 0, ani);
             if (isPlayer1 == true)
@@ -112,9 +114,12 @@ public class TinkernTom : MonoBehaviour
     {
         yield return new WaitForSeconds(3);
         dash = 1;
+        pasBarHalf.SetActive(true);
         //LeanTween.moveX(dashu.GetComponent<RectTransform>(), -125,ani);
         yield return new WaitForSeconds(3);
         dash = 2;
+        pasBarFull.SetActive(true);
+        pasBarHalf.SetActive(false);
         //LeanTween.moveX(dashu.GetComponent<RectTransform>(), 0, ani);
     }
     public IEnumerator Passive()//Button RB

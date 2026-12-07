@@ -8,7 +8,7 @@ public class CDS : MonoBehaviour
     public float powerUp = 0;
     public int datime;
     public GameObject box,mimes;
-    public GameObject icon1, icon2, icon3;
+    public GameObject pasBarHalf, pasBarFull, tier1BarHalf, tier1BarFull;
     bool enoughSlices = true;
     public bool isPlayer1, isPlayer2;
 
@@ -21,26 +21,26 @@ public class CDS : MonoBehaviour
     }
 
     // Update is called once per frame
-    void Update()
+    void FixedUpdate()
     {
-        if (powerUp == 0) { icon1.SetActive(false); icon2.SetActive(false); icon3.SetActive(false); StartCoroutine(Always()); }
+        if (powerUp == 0) { pasBarHalf.SetActive(false); pasBarFull.SetActive(false); tier1BarHalf.SetActive(false); tier1BarFull.SetActive(false); StartCoroutine(Always()); }
         if (powerUp >= 2) 
         {
-            icon1.SetActive(true);
-            if (isPlayer1 == true)
-            {
-                if (Input.GetAxis("Dash") == 1)
-                {
-                    StartCoroutine(Passive());
-                }
-            }
-            if (isPlayer2 == true)
-            {
-                if (Input.GetAxis("Passive2") == 1)
-                {
-                    StartCoroutine(Passive());
-                }
-            }
+           tier1BarHalf.SetActive(true);
+            //if (isPlayer1 == true)
+            //{
+            //    if (Input.GetAxis("Dash") == 1)
+            //    {
+            //        StartCoroutine(Passive());
+            //    }
+            //}
+            //if (isPlayer2 == true)
+            //{
+            //    if (Input.GetAxis("Passive2") == 1)
+            //    {
+            //        StartCoroutine(Passive());
+            //    }
+            //}
              
         }
         //if (powerUp >= 4)
@@ -50,23 +50,23 @@ public class CDS : MonoBehaviour
         //}
         if (powerUp == 4)
         {
-            icon3.SetActive(true);
+            tier1BarFull.SetActive(true);
             enoughSlices = false;
 
-            if (isPlayer1 == true)
-            {
-                if (Input.GetAxis("Tier2") == 1)
-                {
-                    StartCoroutine(Tier2());
-                }
-            }
-            if (isPlayer2 == true)
-            {
-                if (Input.GetAxis("p2Tier2") == 1)
-                {
-                    StartCoroutine(Tier2());
-                }
-            }
+            //if (isPlayer1 == true)
+            //{
+            //    if (Input.GetAxis("Tier2") == 1)
+            //    {
+            //        StartCoroutine(Tier2());
+            //    }
+            //}
+            //if (isPlayer2 == true)
+            //{
+            //    if (Input.GetAxis("p2Tier2") == 1)
+            //    {
+            //        StartCoroutine(Tier2());
+            //    }
+            //}
         }
 
 
@@ -95,8 +95,10 @@ public class CDS : MonoBehaviour
     {
         yield return new WaitForSeconds(3);
         powerUp = 1;
+        pasBarHalf.SetActive(true);
         yield return new WaitForSeconds(3);
         powerUp = 2;
+        pasBarFull.SetActive(true);
     }
     IEnumerator Delivery()
     {
@@ -107,8 +109,8 @@ public class CDS : MonoBehaviour
         enoughSlices = true;
         yield return new WaitForSeconds(datime);
         //off
-        icon2.SetActive(false);
-        icon3.SetActive(false);
+        //icon2.SetActive(false);
+        //icon3.SetActive(false);
         mimes.SetActive(false);
     }
     IEnumerator Passive()//Button LB
@@ -117,13 +119,14 @@ public class CDS : MonoBehaviour
         //on
        //box.SetActive(true);
         powerUp = powerUp - 2;
-        StartCoroutine(this.GetComponent<BasicKartMove>().Dash());
+        StartCoroutine(this.GetComponent<NewInputDriving>().Dash());
         enoughSlices = true;
         yield return new WaitForSeconds(2);
+        pasBarHalf.SetActive(false); pasBarFull.SetActive(false);
         //off
         //this.GetComponent<BasicKartMove>().speed = 50;
-        icon1.SetActive(false);
-       // box.SetActive(false);
+        //icon1.SetActive(false);
+        // box.SetActive(false);
     }
     IEnumerator Tier2()
     {
@@ -137,8 +140,8 @@ public class CDS : MonoBehaviour
         enoughSlices = true;
         yield return new WaitForSeconds(datime);
         //off
-        icon2.SetActive(false);
-        icon3.SetActive(false);
+        tier1BarHalf.SetActive(false); 
+        tier1BarFull.SetActive(false);
         //off
         //tathrow.SetActive(false);
 
